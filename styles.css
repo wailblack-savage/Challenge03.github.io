@@ -1,0 +1,62 @@
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+body {
+    background-color:  hsl(0, 0%, 8%) ;
+    text-align: center;
+    margin: 0;
+}
+
+.card {
+    background-color:  hsl(0, 0%, 12%) ;
+    width: 24em;
+    border-radius: 1em;
+    margin: 0 auto;
+    color: hsl(0, 0%, 100%);
+    font-family: 'Inter';
+    height: 37em;
+}
+
+.img {
+    border-radius: 10em;
+    width: 5.5em;
+    margin-top: 2em;
+}
+.jess {
+    font-size: 1.6em;
+    margin-bottom: .4em;
+}
+.location {
+    color: hsl(75, 94%, 57%);
+    font-style: normal;
+    font-weight: 600;
+    font-size: .9em;
+}
+.description {
+    font-weight: 400;
+    font-size: 0.9em;
+    font-weight: 200;
+    margin-top: 2em;
+    margin-bottom: 1.7em;
+}
+
+.socials {
+    background-color: hsl(0, 0%, 20%);
+    border-radius: .5em;
+    padding: .85em;
+    width: 75%;
+    margin: 1.1em auto;
+    font-size: .95em;
+    
+}
+.socials:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 12%);
+}
+.link {
+    text-decoration: none;
+    color: hsl(0, 0%, 100%);
+}
